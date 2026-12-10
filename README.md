@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img src="assets/hero-light.svg" alt="leegunsun, Flutter & Spring Boot developer" width="100%">
+  <img src="assets/hero-light.svg" alt="LEE GUN SUN, Flutter & Spring Boot developer" width="100%">
 </picture>
 
 ### Stack
